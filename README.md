@@ -263,8 +263,177 @@ Foram feitas pesquisas de campo para conversar com viajantes de primeira viagem
 
 Outros detalhes vão ser levantados no final de cada capítulo do livro
 
-Parei no 65
+## Análise e síntese
+Após as etapas de levantamento de dados da fase de imersão, os próximos passos são análise e síntese das informações coletadas. Para tal, os insights são organizados de maneira a obter-se padrões e a criar desafios que auxiliem na compreensão do problema.
 
+### Análise e síntese
+
+### Cartões de insights
+- O que é?
+    - É um resumo da ideia que foi levantada no passo anterior num pequeno cartão
+- Quando usar?
+    - Quando precisamos identificar padrões. Pode ser usado mais de um cartão
+- Como aplicar?
+    - Sempre que você precisar analisar um conteúdo para resumir e retirar o que for interessante para resolver o problema
+
+Ideia é uma solução gerada para atender a um ou mais insights. Insight é o achado proveniente da imersão, a identificação de uma oportunidade
+
+### CASE - Cartões de insight para inovação na copa do mundo de 2014
+Foram gerados cartões que se tornaram iniciativas
+- Acontecimentos inesperados tornam a viagem especial
+- Turistas querem viver o dia a dia das pessoas locais mas acabam fazendo o cronograma de turista
+- Turistas nem sempre tem aparelhos e tecnologia a vontade ou não sabem utilizar ele
+- Turistas não entendem o sistema de onibus e acabam utilizando taxi mesmo sendo mais caro
+- Na hora do jogo, geralmente é utilizado mensagens de texto
+- Depois dos jogos muitos torcedores buscam bares e rodas de samba
+- Compra de ingresso geralmente está lotada e com cambistas
+- Meio digital acaba roubando seus dados
+- Não pode compartilhar imagens da copa do mundo por causa da fifa
+- Facebook e twitter tem muitas mensagens desnecessárias em momentos de copa do mundo
+- Informações da internet tem problema de veracidade
+
+### Diagrama de afinidades
+- O que é?
+    - Organização dos cartões por tema
+- Quando usar?
+    - Quando precisa separar em coisas semelhantes
+- Como aplicar?
+    - Junta todos os cartões e vai separando por tema. Pode ser feito por mais de uma equipe e pode ser reiniciado.
+
+### CASE - Identificando áreas de oportunidade para o monitoramento de crônicos
+Utilizando o diagrama de afinidades foram encontrados noves áreas de melhorias
+- Hábitos / comportamento
+- Prevenção
+- Relação com o médico
+- Sistema de saúde
+- Família
+- Seguradora
+- Tecnologia
+- Tratamento
+- Corretor
+
+Essas áreas se destrincharam em 18 melhorias
+
+### Mapa conceitual
+- O que é?
+    - Visualização gráfica utilizada para simplificar dados complexos
+- Quando usar?
+    - Quando precisamos visualizar etapas especificas de maneira rápida sem precisar fazer uma análise muito grande
+- Como aplicar?
+    - Elenque palavras e frases mãe para serem o centro do tema. Depois ramifique esses centros
+
+### CASE - Mapa conceitual para redesenho da experiência de um caixa eletrônico
+Foi feito o desenho e quando alguém trazia alguma coisa nova, essa coisa era colocada num lugar especifico para se agrupar com outras coisas relacionadas
+
+### Critérios norteadores
+- O que é?
+    - Coisas que não devem sair de vista para que o projeto tenha sucesso
+- Quando usar?
+    - A todo momento
+- Como aplicar?
+    - Eles surgem das necessidades e tem que sempre serem atualizados para seguir com o que está sendo resolvido
+
+### CASE - Critérios para novas ofertas de outsourcing de TI
+Utilizando o que já foi falado até o momento encontraram algumas coisas que poderiam ser feitas em outsourcing
+- Posição boa entre os concorrentes
+- Compromisso com inovação
+- Relação custo / benefício
+- Fidelizar clientes
+- Valorização do fator humano nas equipes
+
+### Personas
+- O que é?
+    - São caracteristicas de pessoas no seu trabalho. Não precisa ser uma pessoa especifica. É mais um conjunto de coisas que várias pessoas fazem
+- Quando usar?
+    - Quando precisa gerar e validar ideias
+- Como aplicar?
+    - Juntar várias informações e criar uma pessoa com essas caracteristicas
+
+### CASE - Perfis extremos de pacientes crônicos
+Com analise foram encontrados 6 aspectos positivos e negativos em pacientes
+- Independente / dependente
+- Tecnológico / Não tecnológico
+- Negação da doença / Aceitação da doença
+- Procura informações / Não procura informações
+- Desregrado / Regrado
+- Relação médico profissional / Relação médico pessoal
+
+Também foi visto como o paciente se relaciona com alimentação, atividade física e medicamento
+
+Com esses dados foram criados 5 personas modificando o que cada paciente fazia e não fazia.
+
+### Mapa de empatia
+- O que é?
+    - Síntese do que o cliente diz, faz, sente e pensa
+- Quando usar?
+    - Muita informação e pouca empatia
+- Como aplicar?
+    - Dividir em 6 categorias
+    - O que o cliente enxerga?
+    - O que o cliente ouve?
+    - O que o cliente realmente pensa e sente?
+    - O que o cliente diz e faz?
+    - Quais as dificuldades do cliente?
+    - Quais as conquistas do cliente?
+
+### CASE - Wanderley, usuário típico de concessionária de energia
+Foi criado o Wanderley que é uma persona e foi dado a ele um mapa de empatia. Quando uma pessoa estava bem vestida o respeito do Wanderley aumentava com essa pessoa
+
+### Jornada do usuário
+- O que é?
+    - Mostra como o usuário utiliza o serviço desde o começo até depois do fim
+- Quando usar?
+    - Quando é necessário entender as etapas que o cliente faz na compra, descarte e compra novamente de um produto
+- Como aplicar?
+    - Foque numa etapa especifica de uma persona especifica. Posteriormente essa melhoria pode ser utilizada para outras personas ou em outras etapas
+
+### CASE - Jornada de compra de título de capitalização
+Foi entendido as etapas de compra e recompra de títulos de capitalização de transportes ferroviários 
+
+Depois analisando as etapas com personas diferentes para entender como cada persona faz aquela etapa
+
+### Blueprint
+- O que é?
+    - É um desenho do processo completo desde o cliente até a empresa que está prestando o serviço
+- Quando usar?
+    - Quando precisamos analisar todos os processos e entender quais são realmente necessários e quais precisam de uma melhoria
+- Como aplicar?
+    - Definir etapas, evidênciar, ações realizadas por clientes, ações visiveis por funcionários, ações invisiveis e linha de aceitação
+
+### CASE - Blueprint de serviço de atendimento de call center
+Foi analisado todas as etapas de um inciente de sinistro de um carro para ver como estava sendo feito e quais partes poderiam melhorar
+
+### Projeto andorinha
+Uma experiência muito além do avião
+
+### Análise e síntese
+Conseguiu personas e uma jornada do viajante
+
+### Personas
+Analisando as respostas conseguiram pegar dados que foram utilizados para criar personas
+- João
+    - Sempre andou de onibus para visitar a família nas férias mesmo demorando 6 dias. Quando a mãe morreu teve que ir de avião
+- Mônica
+    - Por ter mãe idosa e filhos que não pagam onibus prefere ir de onibus pois ficaria muito caro de avião
+- Felipe
+    - Nunca viajou muito longe mas comprou uma passagem de avião parcelada num site para visitar a madrinha em Salvador
+
+### Jornada do viajante
+Fez um infográfico com as etapas de uma viagem
+- Passagem
+- Mala
+- Embarque
+- Espera
+- Entrada na aeronave
+- Transporte
+- Preparação de documentos
+- Ida ao aeroporto
+- Localização
+- Check-in
+- Durante o voo
+- Mala
+
+Parei na página 99
 
 
 
