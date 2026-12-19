@@ -433,7 +433,175 @@ Fez um infográfico com as etapas de uma viagem
 - Durante o voo
 - Mala
 
-Parei na página 99
+## Ideação
+Essa fase tem como intuito gerar ideias inovadoras para o tema do projeto e, para isso, utilizam-se as ferramentas de síntese criadas na fase de análise para estimular a criatividade e gerar soluções que estejam de acordo com o contexto do assunto trabalhado.
+
+### Ideação
+Sempre é bom incluir pessoas que entendem do assunto para servir como usuários. Utilizar brainstorming para geração de ideias que serão validadas em todas as reuniões
+
+### Brainstorming
+- O que é?
+    - Reunião rápida para gerar várias ideias sobre um assunto
+- Quando usar?
+    - Quando precisamos de um grande volume de ideias
+- Como aplicar?
+    - Quanto maior a quantidade de ideias melhor
+    - Evite julgar as ideias, deixa para um momento posterior
+    - Ideias ousadas são bem vindas
+    - Ideias podem ser combinadas ou desmembradas de acordo com necessidade
+
+### CASE - Ideias para um help desk encantador
+Dividiram 10 pessoas em 2 equipes e fizeram um brainstorming para melhorar o processo de help desk. Como resultados tivemos o dia do email que é um dia para limpar a caixa de email, palestras sobre insegurança e tutoriais de como resolver problemas recorrentes
+
+### CASE - Brainstormiário
+Utilizando imagens e videos conseguiram com que a equipe tivesse ideais de mais emoção para caixas eletrônicos
+
+### Workshop de cocriação
+- O que é?
+    - Atividades em grupo com pessoas que são o usuário final ou a equipe que pediu o projeto
+- Quando usar?
+    - Quando se precisa de validação das ideias que foram apresentadas
+- Como aplicar?
+    - Participantes são estimulados a interagir e começa com uma atividade que não tem relação com o projeto. Também tem pausas para comes e bebes
+
+### CASE - Workshop em formato de jogo
+Foi perguntado o que cada pessoa valorizava e depois foi apresentado o jogo com 5 fases
+- Divulgação
+- Oferta
+- Aquisição
+- Vigência
+- Fidelização
+
+Em cada fase quem criasse mais ideias era o vencedor daquela fase. Mais de 40 ideias foram criadas nesse jogo.
+
+### Cardápio de ideias
+- O que é?
+    - Síntese de todas as ideias levantadas
+- Quando usar?
+    - Quando precisamos tangibilizar a quantidade de ideias e fazer uma documentação com os resultados parciais
+- Como aplicar?
+    - Parece um menu de restaurante onde cada ideia é uma opção do cardápio
+
+### CASE - Cardápio de ideias para o monitoramento de pacientes crônicos
+No projeto dos pacientes crônicos foram geradas 66 ideias. Os atores são o paciente, a seguradora e o médico.
+
+Ao longo do processo ideias foram combinadas para resolver problemas mais complexos. As ideias que não foram utilizadas podem ser utilizadas posteriormente para resolver outros problemas.
+
+### Matriz de posicionamento
+- O que é?
+    - Um ranking de ideias para posicionar as melhores para serem prototipadas
+- Quando usar?
+    - Para tomada de decisão para próximos passos
+- Como aplicar?
+    - Agrupamento de ideias por semelhança e no caso de um volume muito grande uma pré seleção
+
+### CASE - Selecionando ideias de seguros para comercialização por celular
+Foi feito uma matriz entre requisitos e ideias para ver quais delas atendiam mais criterios e seguir com essas ideias.
+
+### CASE - Analisando ideias para inovação em caixas eletrônicos
+Depois de uma analise foram encontrados os seguintes critérios:
+
+1. A área de oportunidade era educação, gamerização e personalização
+2. Em qual tipo de interface a ideia se inseria
+3. Aderência com o contexto do usuário
+4. Grau de inovação
+
+Com esses critérios foi feita uma matriz com as ideias e visto qual que se encaixava melhor
+
+### Matriz retorno x Inovação
+Depois foram colocadas numa segunda matriz para ver o grau de inovação e retorno. Na parte de inovação tivemos:
+
+1. Essenciais
+2. Desejavel
+3. Fora da caixa
+
+Na parte de retorno tivemos coisas do tipo:
+
+1. Diminui a fila
+2. Encanta o cliente
+3. Facilita o uso
+4. Reduz sensação de insegurança
+5. Agrega valor a marca
+6. Reduz reclamações
+7. Reduz custos com erros
+8. Reduz custos com operações
+
+Com esses dois filtros as melhores ideias poderam ser selecionadas
+
+### Projeto andorinha
+Uma experiência muito além do avião. 
+
+### Ideação
+Foram geradas várias ideias baseado no que faz com que o cliente não faça o seu primeiro voo. Foi levada em consideração a jornada do viajante iniciante também
+
+- Passagem com kit primeira viagem
+- Espera com salas de companhia
+- Embarque com passagem em forma de pulseira
+- Entrada na aeronave com poltrona personalizada
+- Transporte com taxi perto
+- Mala com pallet da família
+- Preparação de documentos com pasta porta documentos
+- Ida ao aeroporto com taxi na porta
+- Localização com sinalização visual dos portões de embarque
+- Check-in com personalização das malas
+- Durante o voo eram oferecidas comidas tipicas do destino
+- Mala com entregador da bagagem no desembarque
+
+## Prototipação
+A prototipação tem como função auxiliar a validação das ideias geradas e, apesar de ser apresentada como uma das últimas fases do processo de design thinking, pode ocorrer ao longo do projeto em paralelo com a imersão e a ideação
+
+### Prototipação
+É a parte de tentar fazer uma ideia vir fisicamente para o mundo. Se divide em duas partes
+
+1. Da ótica da equipe de projeto
+2. Do ponto de vista do usuário
+
+A equipe tenta fazer o mais fiel ao que foi proposto e o usuário utiliza e vê onde a equipe pode melhorar o processo
+
+- Níveis de fidelidade
+    - Pode ser de baixa fidelidade ou alta fidelidade
+- Níveis de contextualidade
+    - Restrita
+    - Geral
+    - Parcial
+    - Total
+- Por que prototipar
+    - Reduzir incertezas
+    - Segue um processo de repetição para chegar ao melhor resultado possivel
+    - Antecipar problemas
+    - Testar hipoteses
+
+### Prototipo em papel
+- O que é?
+    - É um desenho com os passos que serão feitos no resultado final
+- Quando usar?
+    - Quando precisamos explicar como o problema será resolvido antes de ser feito um prototipo
+- Como aplicar?
+    - Faça vários desenhos num papel mostrando o fluxo que a solução irá seguir
+
+### CASE - Prototipações em papel para novas funcionalidades e viralização de site
+Objetivo era redesenhar um site para melhorar a experiência levando em consideração reclamações que foram feitas sobre o site. As ideias foram levadas aos usuários para validação.
+
+Os usuários fizeram os testes e tivemos o resultado abaixo:
+
+1. Envie cupons fiscais todos os dias!
+    1. Se enviar 5 em uma semana ganha 1 envio de graça. A maioria envia 3 cupons por semana
+        1. Retorno positivo
+        2. Bem recebida pelos usuários
+        3. Alguns usuários se confudiram com o simbolo de estrela e preferiram que fosse usado um simbolo de cupom
+2. Compartilhe
+    1. Adicionado um botão de compartilhamento
+        1. Se você ganhar não se esqueça do amigo
+        2. Jogar para reformar a casa
+        3. Retorno negativo 
+        4. Ninguém queria compartilhar o site
+        5. A maioria não possui rede social e se recusaria a compartilhar
+
+### CASE - Wireframes para versão de software em iPhone
+
+Parei no 129
+
+
 
 
 
