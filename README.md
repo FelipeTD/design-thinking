@@ -598,8 +598,124 @@ Os usuários fizeram os testes e tivemos o resultado abaixo:
         5. A maioria não possui rede social e se recusaria a compartilhar
 
 ### CASE - Wireframes para versão de software em iPhone
+Foram feitas várias prototipações em papel de um software de retrato falado antes de criar o prototipo realmente
 
-Parei no 129
+### Modelo de volume
+- O que é?
+    - Representação de um produto com qualidade alta ou baixa
+- Quando usar?
+    - Tirar do conceito e mostrar algo na prática para viabilizar sua produção
+- Como aplicar?
+    - Pode ser feito com papel ou materiais mais pesados
+
+### CASE - iPad analógico
+Caso de iPad com apoio e formas de ser carregado para outros lugares. Ele acabou sendo utilizado como elemento de descontração e para desenhos que poderiam ser utilizados posteriormente
+
+### CASE - Produto para recolhimento de troco
+Seria para colocar moedas e receber um recibo do valor que foi colocado. A justificativa era que as moedas caiam e as pessoas não pegavam essas moedas. O prototipo não foi para frente pois as pessoas não usavam.
+
+### Encenação
+- O que é?
+    - Pode ser uma conversa entre pessoas ou de uma pessoa com um computador
+- Quando usar?
+    - Quando se deseja simular um processo
+- Como aplicar?
+    - Pode ser com 2 pessoas ou mais. Cada pessoa deve simular uma iteração com a outra pessoa.
+
+### CASE - Encenação de caixa eletrônico do futuro
+Juntaram 23 pessoas e dividiram em 4 equipes para discutir sobre o caixa do futuro. Mostraram o que é uma relação de amor com uma coisa e pediram para fazer com que funcionasse com o caixa utilizando a encenação.
+
+### Storyboard
+- O que é?
+    - Representação visual de uma história
+- Quando usar?
+    - Comunicar uma ideia ou refinar um serviço final
+- Como aplicar?
+    - O importante é representar visualmente o que se deseja comunicar. Pode ser digital ou fisico.
+
+### CASE - Comunicação de novas funcionalidades para um site
+Fizeram uma animação para mostrar uma nova funcionalidade para um site de cupons
+
+1. Mulher vai ao supermercado
+2. Ve o cartaz ao pagar as contas
+3. Ao chegar em casa o filho ajuda a mãe a cadastrar
+4. O filho percebe que ao cadastrar 5 cupons você ganha 1 de graça
+
+### Prototipo de serviços
+- O que é?
+    - Simulação de ambientes e fluxos
+- Quando usar?
+    - Quando precisamos prestar atenção a cada passo do fluxo
+- Como aplicar?
+    - Ambiente adequado para realizar a simulação
+
+### CASE - Gincana para a saúde
+Uma gincana para melhorar os hábitos de saúde das pessoas.
+
+O resultado seria baseado no peso das pessoas e quanto elas perderam de peso. Durante a gincana foram disponibilizados coisas para ajudar nessa jornada e essas coisas foram validadas para ver se ajudava ou atrapalhava no fluxo.
+
+### CASE - Diferentes pontos de venda em concessionária de transporte
+Foram feitos testes para verificar qual o melhor lugar para se oferecer produtos financeiros
+
+### Projeto andorinha
+Uma experiência muito além do voo
+
+### Prototipação
+Foram testadas realmente três ideias:
+
+- Kit de primeira viagem
+    - Dividiu a viagem em 5 etapas
+    - Utilizou um pequeno kit de escova de dentes para explicar sobre as malas
+    - Tapa olho para dormir durante a viagem
+    - Almofada inflável para o pescoço
+- Pesquisa de preço via SMS
+    - Mandar ofertas via SMS para as pessoas que não usam a internet
+    - Tentou abordar pessoas em local movimentado sem sucesso
+    - Quando foi na praça conseguiu mais atenção das pessoas
+    - Algumas pessoas não gostaram e outras ficaram interessadas
+    - Ninguém questionou sobre o serviço ser via SMS
+- Taxi porta a porta
+    - Impressionantemente as pessoas gostaram do serviço
+
+### A solução proposta
+Essas e outras propostas como família no aeroporto, despedida e preocupação com a mala. Para a família foi indicado um centro de entertenimento antes da viagem
+
+O fluxo seria:
+
+1. Uma pessoa fala sobre o serviço de SMS
+2. O cliente manda as informações para saber o melhor preço de passagem
+3. O atendente pode ajudar o cliente ligando para ele confirmar a compra e outras informações
+4. Cliente recebe um kit de primeira viagem
+5. Se optar pelo taxi porta a porta, uma pessoa leva ele até o aeroporto e depois outra pessoa leva até o destino depois do pouso
+6. Se o cliente optou pelo centro de entertenimento, o taxi leva ele até o centro
+7. Depois do checkin, o cliente recebe uma pulseira para ser identificado no centro de entertenimento e identificar suas malas
+8. Outras pessoas também podem adquirir uma pulseira para ficar no centro
+9. No centro tem brinquedos, simuladores de voo, palestras, shows, lojas, lanchonetes e muito mais!
+10. Quando for sair do centro tem vários quartos diferentes para casais apaixonados, família e amigos
+11. Enquanto o passageiro vai para o voo, sua família pode ficar no centro o tempo que quiser
+12. No aeroporto vai ter uma pessoa para guiar o passageiro
+13. Quando chega no destino, o passageiro recebe fotos do tempo que ficou no centro
+
+### Prototipação na feira de são cristovão
+A ideia foi colocada a prova num lugar de verdade. As pessoas gostaram da ideia do centro de diversão.
+
+Foram distribuidos aviões de balão para as pessoas ficarem interessadas pelo produto. 
+
+### Beneficios da experiência muito além do avião:
+- Treinar futuros viajantes
+- Experiência social que se extende a família
+- Experiência de viajar de avião
+- Agregar valor a viagem
+- Gerar receita via parcerias
+- Antecipar processo de checkin
+- Tirar pessoas do aeroporto em tempos mais movimentados
+- Reduzir estresse e espera
+- Atenuar efeitos do "caos aereo"
+
+## Agora que tenho soluções inovadoras, preciso transformá-las em negócio
+A ideia precisa manter sua essência desde a ideia até a implementação no mercado. 
+
+Utilize outros modelos além do design thinking para atingir os resultados. Dependa de outras pessoas que entendem mais da área que a ideia está sendo estudada. Descubra, colabore, inove!
 
 
 
